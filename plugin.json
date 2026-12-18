@@ -1,0 +1,17 @@
+{
+  "name": "agr-vietgap-crop-certification",
+  "displayName": "Chuẩn bị hồ sơ và nhật ký đồng ruộng đạt chứng nhận VietGAP trồng trọt",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-vietgap-crop-certification",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ và nhật ký đồng ruộng đạt chứng nhận VietGAP trồng trọt - thiết lập quy trình canh tác, hệ thống sổ sách nhật ký đồng ruộng | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-vietgap-crop-certification cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-vietgap-crop-certification"
+  ]
+}
